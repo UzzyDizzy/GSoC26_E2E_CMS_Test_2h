@@ -1,0 +1,16 @@
+[
+    {
+        "model": "L2ViT",
+        "scratch_acc": 0.813,
+        "scratch_mse": 419064128.0,
+        "finetune_acc": 0.8485,
+        "finetune_mse": 323463424.0
+    },
+    {
+        "model": "XCiT",
+        "scratch_acc": 0.829,
+        "scratch_mse": 366977376.0,
+        "finetune_acc": 0.865,
+        "finetune_mse": 275075680.0
+    }
+]
